@@ -147,7 +147,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Credits
 
 *   Developed and Maintained by Oblivion (Oblivion)
-*   [Link to Oblivion Website](https://odh.ivan-vcard.xyz)
+*   [Link to Oblivion Website](https://obliviondh.com)
 
 Copyright © 2025 Oblivion (Oblivion).  All rights reserved.
 
