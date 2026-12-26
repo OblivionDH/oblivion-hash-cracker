@@ -47,7 +47,7 @@ The Oblivion Hash Cracker is a Python-based tool designed for security professio
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/ivanbg2004/oblivion-hash-cracker.git
+    git clone https://github.com/OblivionDH/oblivion-hash-cracker.git
     cd odh-hash-cracker
     ```
 
@@ -103,7 +103,7 @@ The Oblivion Hash Cracker is a Python-based tool designed for security professio
 Enter the hash: e5e9fa1ba31ecd1ae84f75caaa474f3a663f05f4
 Enter the hash type (md5, sha1, sha256, etc.): sha1
 Choose attack type (wordlist, brute-force, rainbow-table, or auto): auto
-Enter path to wordlist: You can use: https://raw.githubusercontent.com/ivanbg2004/oblivion-hash-cracker/refs/heads/main/odh-wordlist.txt
+Enter path to wordlist: You can use: https://raw.githubusercontent.com/OblivionDH/oblivion-hash-cracker/refs/heads/main/odh-wordlist.txt
 Enter charset for brute-force (e.g., abcdefghijklmnopqrstuvwxyz0123456789): abcdefg
 Enter minimum password length: 1
 Enter maximum password length: 4
@@ -113,7 +113,7 @@ Enter maximum password length: 4
 
 To enhance the effectiveness of the wordlist attack, we provide a curated wordlist specifically designed for this tool. This wordlist is designed for fast, ethical cracking and is available at:
 
-[Check it out here!](https://raw.githubusercontent.com/ivanbg2004/oblivion-hash-cracker/refs/heads/main/odh-wordlist.txt)
+[Check it out here!](https://raw.githubusercontent.com/OblivionDH/oblivion-hash-cracker/refs/heads/main/odh-wordlist.txt)
 
 **Important Considerations:**
 
